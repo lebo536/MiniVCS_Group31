@@ -474,12 +474,12 @@ After running **Clean and Build**, NetBeans also creates the `build` and `dist` 
 MiniVCS was developed by Group 31. Each team member was responsible for different parts of the project.
 
 * **Imanathi Ngqaka – Lead Developer and Integration:** Worked on the Repository class, ActivityLogger, project setup and integration.
-* **Tamia Moonsamy – Core Storage Developer:** Worked on HistoryManager, Commit, ObjectStore and BlobStore.
+* **Tamia Moonsamy – Core Storage Developer:**  Worked on HistoryManager, ObjectStore and BlobStore. Incorporated and developed functionality using the Commit class initially implemented by Lebohang Motsoeneng.
 * **Xola Rengo – Change Detection Developer:** Worked on StagingArea, FileScanner, IgnoreRules, HashUtil and status checking.
 * **Ekageng Mokgothadi – Diff and Rollback Developer:** Worked on DiffEngine and rollback functionality.
 * **Thabo De Beer – UI Developer:** Worked on CLIMenu and the Swing MainGUI.
 * **Mongezi Mthembu – Testing and Debugging Engineer:** Worked on test folders, normal and edge cases, and bug reports.
-* **Lebohang Motsoeneng – Documentation Lead:** Worked on the design document, README and GA2 and GA7 reflection.
+* **Lebohang Motsoeneng – Java Component Developer and Documentation Lead:** Initially implemented the HashUtil utility class and Commit class, providing reusable Java components whose functionality was subsequently incorporated into other team members' assigned tasks. Also prepared the design document, README and GA2 and GA7 reflections.
 
 ## Conclusion
 
